@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Information</title>
+
+    <style>
+        /* 1. Global Body Styles - UC GREEN THEME */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            /* Gradient from a dark forest green to your specific #006233 */
+            background: linear-gradient(135deg, #00331a 0%, #006233 100%);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 2. Main Profile Card Container */
+        .profile-card {
+            background-color: #ffffff;
+            width: 100%;
+            max-width: 600px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3); 
+            text-align: center;
+            /* Thick Green top border */
+            border-top: 10px solid #006233;
+            border-bottom: 10px solid #006233;
+        }
+
+        /* 3. Image Styling */
+        .profile-img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #fff; 
+            /* Green ring matching the theme */
+            box-shadow: 0 0 0 5px #006233; 
+            margin-bottom: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+            /* Slightly softer green glow on hover */
+            box-shadow: 0 0 15px 5px rgba(0, 98, 51, 0.5);
+        }
+
+        /* 4. Headings */
+        h1 {
+            color: #555;
+            font-size: 20px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        h2 {
+            /* The specific green for the name */
+            color: #006233; 
+            font-size: 26px;
+            margin: 15px 0;
+            font-weight: 800;
+        }
+
+        h3 {
+            /* Same green for subheadings */
+            color: #006233;
+            border-bottom: 2px solid #a3d1ba; /* Light green line */
+            padding-bottom: 10px;
+            margin-top: 30px;
+            text-align: left;
+        }
+
+        /* 5. Paragraphs and Lists */
+        p {
+            color: #444;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .left-align {
+            text-align: left;
+        }
+
+        ul {
+            text-align: left;
+            padding-left: 20px;
+            color: #555;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+        
+        li::marker {
+            color: #006233; /* Green bullets */
+            font-size: 1.2em;
+        }
+
+        /* 6. Horizontal Rule Customization */
+        hr {
+            border: 0;
+            height: 1px;
+            /* Gradient line using the green */
+            background-image: linear-gradient(to right, rgba(0, 0, 0, 0), #006233, rgba(0, 0, 0, 0));
+            margin: 25px 0;
+        }
+
+        /* 7. Link/Button Styling */
+        a {
+            color: #ffffff;
+            /* Green Background */
+            background-color: #006233;
+            padding: 10px 20px;
+            border-radius: 30px; 
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block; 
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 98, 51, 0.3);
+        }
+
+        a:hover {
+            /* Darker green on hover */
+            background-color: #004d25; 
+            transform: translateY(-2px); 
+            box-shadow: 0 6px 12px rgba(0, 98, 51, 0.4);
+        }
+
+        /* 8. Bold Text Highlight */
+        b {
+            color: #006233; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        
+        <h1>Welcome to My Profile</h1>
+        
+        <img src="My Pfp.png" alt="Photo of Me" class="profile-img">
+
+        <hr>
+
+        <h2>Hi, I am Kent Alfred T. Tangonan</h2>
+        
+        <hr>
+
+        <p>
+            <b>Age:</b> 19 Years Old<br>
+            <b>Location:</b> E-A-29, Quarry Area, Headquarters Support, Fort del Pilar, Philippine Military Academy, Baguio City
+        </p>
+
+        <p>
+            <i>"I study at University of the Cordilleras."</i>
+        </p>
+
+        <hr>
+
+        <h3>My Hobbies:</h3>
+        <ul>
+            <li>Playing Mobile Games</li>
+            <li>Reading Manga/Manhwa/Manhua</li>
+            <li>Gaming</li>
+            <li>Coding</li>
+        </ul>
+
+        <h3>My Interests:</h3>
+        <p class="left-align">
+            I am currently interested in <b>Business</b>, <b>Crypto</b>, and <b>Youtube Automation</b>. 
+            I enjoy watching mukbangs on YouTube.
+        </p>
+        
+        <br>
+        <p>Contact me at:</p>
+        <a href="mailto:kenjungtarlit@gmail.com">kenjungtarlit@gmail.com</a>
+
+    </div>
+
+</body>
+</html>
